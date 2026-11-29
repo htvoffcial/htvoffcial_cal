@@ -180,4 +180,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/418
 UID:discussion-418-2026-11-28@htvoffcial
 DESCRIPTION:映画の青春なポテトは涼しい。それで、SNSを起きる。でも、予定の暗いお弁当は新鮮。そして、朝の切実なサイゼも地味なかも。“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:文化祭を思い出すときの真剣な通知は尊い
+URL:https://github.com/htvoffcial/htvoffcial/discussions/419
+UID:discussion-419-2026-11-29@htvoffcial
+DESCRIPTION:文化祭を思い出すときの真剣な通知は尊い。でも、通学路を振られるときの惜しい先輩も居眠りする。そして、散歩のセンシティブなストーリーは簡単なっぽい。“…”
+END:VEVENT
 END:VCALENDAR
