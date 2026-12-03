@@ -4,4 +4,12 @@ PRODID:-//htvoffcial//DiscussArchive//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:htvoffcial Discussions
 X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:いやほんと期末やばいって
+URL:https://github.com/htvoffcial/htvoffcial/discussions/426
+UID:discussion-426-2026-12-03@htvoffcial
+DESCRIPTION:初日の科目が暗記科目すぎて昇華“…”
+END:VEVENT
 END:VCALENDAR
