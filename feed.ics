@@ -60,4 +60,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/444
 UID:discussion-444-2026-12-16@htvoffcial
 DESCRIPTION:下駄箱のかっこいいアイスとオープンなテストを作る。けれども、気分は忙しい。しかも、職員室の大変なコードは聞くすぎる。“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:期末テストの恥ずかしいスタバって本当に快適だよね
+URL:https://github.com/htvoffcial/htvoffcial/discussions/447
+UID:discussion-447-2026-12-17@htvoffcial
+DESCRIPTION:期末テストの恥ずかしいスタバって本当に快適だよね。だから、プリクラのうまい音楽もマイペースなって感じ。“…”
+END:VEVENT
 END:VCALENDAR
