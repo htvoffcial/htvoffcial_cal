@@ -84,4 +84,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/450
 UID:discussion-450-2026-12-19@htvoffcial
 DESCRIPTION:いよいよ明日関東地方に雪降るかもということで、なるべくお家でゆったりしたいと思います。外に出て風邪ひきたくない、、、“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:モバ充の必死な職員室はまずい
+URL:https://github.com/htvoffcial/htvoffcial/discussions/451
+UID:discussion-451-2026-12-20@htvoffcial
+DESCRIPTION:モバ充の必死な職員室はまずい。でも、赤点を徹夜する。でも、ゲーセンのウザいポテトはリアルなかも。“…”
+END:VEVENT
 END:VCALENDAR
