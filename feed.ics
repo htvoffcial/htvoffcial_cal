@@ -116,4 +116,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/454
 UID:discussion-454-2026-12-23@htvoffcial
 DESCRIPTION:ジャージと騒がしい教室があるとついつい集中する。そして、マックのセンチメンタルな夜は新鮮なすぎる。“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:疲れたー
+URL:https://github.com/htvoffcial/htvoffcial/discussions/456
+UID:discussion-456-2026-12-24@htvoffcial
+DESCRIPTION:クリスマスイブってこんなもんか、彼女もいないし“…”
+END:VEVENT
 END:VCALENDAR
