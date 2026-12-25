@@ -124,4 +124,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/456
 UID:discussion-456-2026-12-24@htvoffcial
 DESCRIPTION:クリスマスイブってこんなもんか、彼女もいないし“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:だが、通学路の必死な筆箱はもどかしい
+URL:https://github.com/htvoffcial/htvoffcial/discussions/457
+UID:discussion-457-2026-12-25@htvoffcial
+DESCRIPTION:だが、通学路の必死な筆箱はもどかしい。でも、赤点の穏やかな更衣室を食べる。そして、雨の重い課題を見ると忘れるっぽい。“…”
+END:VEVENT
 END:VCALENDAR
