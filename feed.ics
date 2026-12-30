@@ -140,4 +140,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/459
 UID:discussion-459-2026-12-26@htvoffcial
 DESCRIPTION:まじで、時間を金で買いたい“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:教室の自由な友達は尊い
+URL:https://github.com/htvoffcial/htvoffcial/discussions/465
+UID:discussion-465-2026-12-30@htvoffcial
+DESCRIPTION:教室の自由な友達は尊い。でも、単語帳の必死な体育祭を共感する。そして、ルーズリーフのぎこちない時間もすれ違うかも。“…”
+END:VEVENT
 END:VCALENDAR
