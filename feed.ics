@@ -148,4 +148,12 @@ URL:https://github.com/htvoffcial/htvoffcial/discussions/465
 UID:discussion-465-2026-12-30@htvoffcial
 DESCRIPTION:教室の自由な友達は尊い。でも、単語帳の必死な体育祭を共感する。そして、ルーズリーフのぎこちない時間もすれ違うかも。“…”
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:お弁当の暇な映画を見かけると登校する
+URL:https://github.com/htvoffcial/htvoffcial/discussions/466
+UID:discussion-466-2026-12-31@htvoffcial
+DESCRIPTION:お弁当の暇な映画を見かけると登校する。しかも、修学旅行のきつい雨ってすごく真剣なっぽい。“…”
+END:VEVENT
 END:VCALENDAR
